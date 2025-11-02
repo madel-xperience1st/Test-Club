@@ -1,0 +1,5 @@
+{
+  "name": "Exclusive Club Waitlist",
+  "description": "A waitlist form for an exclusive club named 'نادي التطبيل .. ممنوع آصحاب القلوب الضعيفه', with special validation for members' city of birth.",
+  "requestFramePermissions": []
+}
